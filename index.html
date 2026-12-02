@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi portafolio | Camilo Palacios</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+    <header>
+      <nav class="navegacion">
+        <img src="Yo.jpg" alt="Mi cara" class="logo">
+
+        <!-- Botón hamburguesa -->
+        <button id="boton-menu">Menú</button>
+
+        <!-- Opciones del menú -->
+        <ul class="menu" id="menu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+      <!-- SECCIÓN DE INICIO -->
+      <section id="inicio" class="inicio">
+        <div class="contenedor">
+          <p class="subtitulo">PORTAFOLIO PERSONAL</p>
+
+          <h1>Hola, soy <span>Camilo Palacios</span></h1>
+
+          <p>
+            Aprendiz de desarrollo web. Estoy aprendiendo a crear páginas web y
+            a mejorar mis habilidades cada día.
+          </p>
+
+          <a class="boton" href="#sobre-mi">Conóceme</a>
+        </div>
+      </section>
+
+      <!-- SECCIÓN SOBRE MÍ -->
+      <section id="sobre-mi" class="seccion contenedor">
+        <h2>Sobre mí</h2>
+
+        <p>
+          Soy bachiller y actualmente estoy aprendiendo desarrollo web. Me
+          interesa la tecnología, aprender cosas nuevas y crear páginas web. Me
+          considero una persona comunicativa, proactiva y dispuesta a aprender. 
+          Tuve la oportunidad de jugar con el equipo sub-20 de Envigado FC, por ende conozco bien los conceptos de disciplina, esfuerzo, compromiso, resciliencia y responsabilidad.
+        </p>
+      </section>
+
+      <!-- SECCIÓN DE HABILIDADES -->
+      <section id="habilidades">
+        <div class="contenedor">
+          <h2>Mis habilidades</h2>
+
+          <!-- Contenedor de las tarjetas -->
+          <div class="tarjetas">
+            <article class="tarjeta">
+              <h3>HTML</h3>
+              <p>Aprendo a organizar el contenido de una página web.</p>
+            </article>
+
+            <article class="tarjeta">
+              <h3>CSS</h3>
+              <p>Aprendo a dar estilos, colores y diseño a las páginas.</p>
+            </article>
+
+            <article class="tarjeta">
+              <h3>JavaScript</h3>
+              <p>Conocimientos iniciales para agregar interactividad.</p>
+            </article>
+
+            <article class="tarjeta">
+              <h3>Python</h3>
+              <p>Conocimientos básicos de programación.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN DE PROYECTOS -->
+      <section id="proyectos" class="seccion contenedor">
+        <h2>Mis proyectos</h2>
+
+        <div class="tarjeta proyecto">
+          <h3>Mi portafolio web</h3>
+
+          <p>
+            Esta página es uno de mis proyectos de aprendizaje. La estoy
+            construyendo con HTML, CSS y JavaScript.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECCIÓN DE CONTACTO -->
+      <section id="contacto" class="seccion contacto">
+        <div class="contenedor">
+          <h2>Contacto</h2>
+
+          <p>¿Quieres comunicarte conmigo?</p>
+
+          <button class="boton" id="boton-mensaje">Mostrar mensaje</button>
+
+          <!-- Aquí aparecerá el mensaje de JavaScript -->
+          <p id="mensaje" class="mensaje"></p>
+
+          <p class="correo">Correo: palacamiloandres54@gmail.com</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+      <p>© 2026 Camilo Palacios - Portafolio personal</p>
+    </footer>
+
+    <!-- Conexión con JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>

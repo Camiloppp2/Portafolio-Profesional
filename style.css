@@ -1,0 +1,211 @@
+/* 1. Variables de colores */
+:root {
+  --vino-oscuro: #4A0E1C;
+  --vino: #8B1E3F;
+  --rosa-claro: #F5E6E8;
+}
+
+/* 2. Estilos generales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth ;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333333;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* 3. Menú */
+header {
+  background: linear-gradient(to bottom right, #4A0E1C, #8B1E3F);
+  border-radius: 10px;
+  padding: 18px 0;
+}
+
+.navegacion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo { 
+  max-width: 100px;
+  border-radius: 10px;
+  margin-left: .5rem;
+}
+
+.menu {
+  display: flex;
+  gap: 18px;
+  list-style: none;
+  margin-right: .5rem;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.menu a:hover { color: #E7A6B8; }
+
+/* 4. Inicio */
+.inicio {
+  padding: 90px 0;
+  text-align: center;
+}
+
+.subtitulo {
+  color: var(--vino);
+  font-weight: bold;
+}
+
+.inicio h1 {
+  color: var(--vino-oscuro);
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.inicio h1 span { color: var(--vino); }
+.inicio p { margin-bottom: 22px; }
+
+/* 5. Botones */
+.boton {
+  display: inline-block;
+  background-color: var(--vino);
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.boton:hover { background-color: var(--vino-oscuro); }
+
+/* 6. Secciones */
+.seccion { padding: 55px 0; }
+
+.seccion h2 {
+  color: var(--vino-oscuro);
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+#sobre-mi p {
+  max-width: 750px;
+  margin: auto;
+  text-align: center;
+}
+
+/* 7. Tarjetas: usamos Grid */
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  color: var(--rosa-claro)
+}
+
+.tarjeta {
+  background: linear-gradient(to bottom left, #4A0E1C, #8B1E3F);
+  padding: 22px;
+  border: 10px solid #E5D1D6;
+  border-radius: 10px;
+  text-align: center;
+}
+
+
+.tarjeta h3 {
+  color: var(--rosa-claro);
+  margin-bottom: 8px;
+}
+
+.proyecto {
+  color: var(--rosa-claro);
+  max-width: 600px;
+  margin: auto;
+}
+
+/* 8. Contacto */
+.contacto {
+  background: linear-gradient(to bottom right, #4A0E1C, #8B1E3F);
+  border-radius: 20px;
+  background-color: var(--vino-oscuro);
+  color: white;
+  text-align: center;
+}
+
+.contacto h2 { color: white; }
+.mensaje { margin-top: 15px; font-weight: bold; }
+.correo { margin-top: 18px; }
+
+/* 9. Pie de página */
+footer {
+  background-color: var(--rosa-claro);
+  color: var(--vino-oscuro);
+  text-align: center;
+  padding: 18px;
+}
+
+
+/* Botón hamburguesa */
+#boton-menu {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Responsive para tablets */
+@media (max-width: 740px) {
+    .menu {
+        gap: 10px;
+    }
+}
+
+/* Responsive para celulares */
+@media (max-width: 440px) {
+
+    .navegacion {
+        flex-wrap: wrap;
+    }
+
+    #boton-menu {
+        display: block;
+        margin: .5rem;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        padding-top: 15px;
+    }
+    .logo {
+      margin: .5rem;
+    }
+
+    /* Clase que muestra el menú */
+    .menu.mostrar {
+        display: flex;
+    }
+
+    .menu li {
+        padding: 8px;
+    }
+}
